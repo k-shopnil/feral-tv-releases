@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.3](notes/v0.4.3.md)** — 2026-12-01 _(Latest)_
+- **[v0.4.4](notes/v0.4.4.md)** — 2026-12-01 _(Latest)_
+- **[v0.4.3](notes/v0.4.3.md)** — 2026-12-01
 - **[v0.4.2](notes/v0.4.2.md)** — 2026-12-01
 - **[v0.4.1](notes/v0.4.1.md)** — 2026-11-30
 - **[v0.4.0](notes/v0.4.0.md)** — 2026-11-30
@@ -21,6 +22,11 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.4](notes/v0.4.4.md) (2026-12-01)
+
+### What's changed
+- **Public release notes QR:** Scanning the QR code in **Settings → App updates** now opens Feral TV’s public changelog (k-shopnil/feral-tv-releases) directly instead of a private repository link.
 
 ## [v0.4.3](notes/v0.4.3.md) (2026-12-01)
 
