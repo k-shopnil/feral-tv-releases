@@ -1,5 +1,148 @@
-# Feral TV — Release Notes
+# Feral TV — Changelog
 
-Public changelog and release notes for **Feral TV** (https://github.com/k-shopnil/feral-tv-releases/releases).
+Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
-Releases here are synced automatically from the private app repository (notes only, no binaries or source).
+## Releases
+
+- **[v0.4.3](notes/v0.4.3.md)** — 2026-12-01 _(Latest)_
+- **[v0.4.2](notes/v0.4.2.md)** — 2026-12-01
+- **[v0.4.1](notes/v0.4.1.md)** — 2026-11-30
+- **[v0.4.0](notes/v0.4.0.md)** — 2026-11-30
+- **[v0.3.13](notes/v0.3.13.md)** — 2026-11-27
+- **[feral TV 0.3.12](notes/v0.3.12.md)** — 2026-11-27
+- **[feral TV 0.3.11](notes/v0.3.11.md)** — 2026-11-27
+- **[feral TV 0.3.10](notes/v0.3.10.md)** — 2026-11-26
+- **[feral TV 0.3.9](notes/v0.3.9.md)** — 2026-11-26
+- **[feral TV 0.3.8](notes/v0.3.8.md)** — 2026-11-26
+- **[feral TV 0.3.7](notes/v0.3.7.md)** — 2026-11-26
+- **[feral TV 0.3.6](notes/v0.3.6.md)** — 2026-11-25
+- **[feral TV 0.3.5](notes/v0.3.5.md)** — 2026-11-25
+- **[feral TV 0.3.0](notes/v0.3.0.md)** — 2026-11-25
+- **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
+
+---
+
+## [v0.4.3](notes/v0.4.3.md) (2026-12-01)
+
+### What's fixed
+- **Wi-Fi SSID in About:** **Settings → About → Device** now displays your connected Wi-Fi network name (SSID) on Wi-Fi and `Ethernet` on Ethernet.
+- **More like this Back navigation:** Clicking titles in **More like this** opens a fresh Details screen cleanly and keeps Back simple (first Back returns directly to the title you started from; second Back returns to your tab and card).
+- **My feral header overlap fixed:** Scrolling down to **Loved ones** fades smoothly below the top navigation bar instead of overlapping the header.
+- **Pause when leaving app:** Active video playback and banner trailers now pause automatically if the app goes to the background or TV sleeps.
+
+## [v0.4.2](notes/v0.4.2.md) (2026-12-01)
+
+### What's new & fixed
+- **Update toast layout fixed:** Anchored the transient `"Updates Available"` tip toast under the Profile/Settings island and kept top-nav tabs single-line so *Anime* never wraps and *Marvel* never clips.
+- **4K buffering screen:** Added a 60% full-screen dim and centered rotating shimmering status messages (*"Playing in 4K"*, *"Good things take time...and buffer a little"*, *"Breathe in, Breathe out meanwhile"*) during disk read-ahead buffering.
+- **Chosen version check mark:** Added a `✓` tick icon and initial focus on the active version in the version picker drawer.
+- **Hourly app update polling:** App APK updates now silently re-check once every hour in the foreground (never interrupting video playback).
+- **Refresh Catalog fill progress:** Settings' **Refresh Catalog** button now shows Netflix-style left-to-right progress fill alongside the percentage label.
+
+## [v0.4.1](notes/v0.4.1.md) (2026-11-30)
+
+### What's fixed
+- **Settings focus & avatar padding:** Fixed the double white focus pill in Settings and gave the profile avatar row proper horizontal breathing room.
+- **Profile & Settings top-nav auto-switch:** Focusing either Profile or Settings in the top split control now smoothly switches to that screen just like the other tabs, with each half keeping its own mint light-leak highlight.
+- **Banner trailer captions off:** Suppressed YouTube closed captions during banner trailer playback (`unloadModule`/`setOption`) so captions don't cover the preview window.
+
+## [v0.4.0](notes/v0.4.0.md) (2026-11-30)
+
+### What's new
+- **Attack on Titan plays:** a TV-friendly copy is picked when your TV can't decode the original.
+- **Your settings, per profile:** trailers, sound and subtitle style now belong to each profile.
+- **New Settings:** App updates, Additional settings and About, with a live subtitle preview.
+- **Hold OK on any title** for quick options: play, love, My List, trailer or Not interested.
+- **Recommended for you:** a new row based on what you love, watch and save.
+- **New avatars:** 18 expressive 3D avatars, or a clean letter tile.
+- **Subtitles apply instantly:** change size in Audio & subtitles while the video plays.
+- **Up Next** fills its button for 5 seconds before the next episode starts.
+- **Trailers** play in a softly blended window beside the title instead of full screen.
+- **Connection card** appears when the internet drops or gets slow.
+
+## [v0.3.13](notes/v0.3.13.md) (2026-11-27)
+
+### What's new
+- **Back where you left off:** leaving a title, or letting it play to the end, returns you to the exact card or banner you opened it from (Home, Continue Watching, My feral, Search). A Marvel Fest film that plays to the end opens the Marvel tab at the top.
+- **Steadier navigation:** the version picker and other pop-ups keep the remote inside them, so the page behind no longer scrolls or jumps. Title pages stay put while you move across the buttons, so the Back label is no longer cut off.
+- **My feral works with the remote:** press down from the tab to reach your titles and move row by row.
+- **Search history:** your recent searches appear as one-tap pills (with Clear history), and Search keeps your results when you come back from a title. The selected result is no longer cut off.
+- **New seek look:** skipping ±10 s shows a soft side ripple with "+10s" / "-10s" that adds up as you keep pressing, clear of the loading spinner.
+- **Avengers: Endgame** now shows the Encore logo.
+
+## [feral TV 0.3.12](notes/v0.3.12.md) (2026-11-27)
+
+### What's new
+- **Download Subtitles:** in Audio & subtitles, one button fetches English subtitles matched to the exact file you're watching. They appear as **On Demand**; if none are found it says **Retry again**. A downloaded match comes back automatically next time.
+- **Smoother 4K:** 4K files now download minutes ahead over several connections instead of a few seconds in memory.
+- **Player controls:** Back now hides the controls first (no more frozen D-pad), and a second Back leaves. Hold left/right to scrub faster the longer you hold. Long titles no longer push the timer off screen; the audio and subtitle labels sit next to the buttons, and the picture dims while controls are up.
+- **New look:** white focus instead of green everywhere, with green kept for Play buttons, Play/Pause and loading animations. Card badges: NEW top-left, 4K top-right, IMAX bottom-right.
+- **Fixes:** Search's Voice button now moves right into the results; the trailer button on series pages is no longer squeezed.
+
+## [feral TV 0.3.11](notes/v0.3.11.md) (2026-11-27)
+
+### What's new
+- **Loved ones & Love button:** Added a profile-tied Love button on Details and a **Loved ones** row below **My List** in My feral
+- **MCU Fest:** Updated Avengers: Endgame to **Avengers: Endgame Encore (2026)**
+- **Player overlay:** Replaced the duplicate title next to the top-left back arrow with the active tab name (Home, Shows, Movies, Anime, Marvel, My feral, or Search)
+
+## [feral TV 0.3.10](notes/v0.3.10.md) (2026-11-26)
+
+### What's new
+- **Tidier Top Watches:** #10 no longer breaks onto a second line, and every rank number is now the same size
+
+## [feral TV 0.3.9](notes/v0.3.9.md) (2026-11-26)
+
+### What's new
+- **New Marvel tab:** the MCU Fest, with a live countdown to *Avengers: Doomsday*
+- **Three ways to watch:** Release Order by phase, Story Order, and the Top Watches
+- **Start Binging** plays the whole list in order, and **Next** in the player jumps to the next movie
+- **Doomsday preparation meter:** hold OK on a title to mark it watched or not, and finished movies tick themselves
+- **Smoother remote navigation everywhere:** Up and Down move one row at a time and never jump to Search
+- **Cleaner IMAX label**
+
+## [feral TV 0.3.8](notes/v0.3.8.md) (2026-11-26)
+
+### What's new
+- **New titles arrive on their own**: the catalog updates quietly in the background, with no need to tap Refresh catalog
+- **Opens straight into your library**: no more waiting on a catalog download at launch
+- **Browse while it updates**: titles stay on screen during an update, and nothing freezes
+- **Much bigger catalog**: now includes the Data and FTP servers (Bigg Boss, Koffee with Karan, Kapil Sharma shows and more)
+- **Profiles, progress and My List kept safe** in their own storage, carried over automatically
+
+## [feral TV 0.3.7](notes/v0.3.7.md) (2026-11-26)
+
+### What's new
+- **4K movies without supported audio** now automatically borrow audio from the Full HD copy (like *Avatar: The Way of Water*)
+- **Fixed audio-video sync** when switching audio languages during playback
+- **Cleaner background trailers** with no YouTube buttons or end-screen cards popping up
+- **Aligned Settings buttons** cleanly with Refresh Catalog and Exit Feral
+- **Cleaner release notes** dialog with scannable QR support for full details
+
+## [feral TV 0.3.6](notes/v0.3.6.md) (2026-11-25)
+
+Sideload build for Android TV (Android 7.0+), signed with the dev key, so it installs over earlier feral builds without losing profiles or progress. From **v0.3.6** onward, future releases update directly in-app from **Settings → Software Update**.
+
+
+### Install on TV
+The repo is private, so the TV needs this initial `v0.3.6` install once (future updates download straight in-app):
+- **From a PC on the same network:** enable Developer options → USB/Network debugging on the TV, then
+  `adb connect <tv-ip>:5555` and `adb install -r feral-tv-0.3.6.apk`
+- **From a phone:** download the APK here, then send it to the TV with *Send Files to TV* (or a USB stick) and open it with a file manager. Allow "Install unknown apps" for that app when asked.
+
+### What's new
+- **In-app Software Update** in Settings (checks private GitHub releases automatically on launch and shows `Update available` / `Updating` / `Up-to-date` status)
+- **Live download progress bar** (`%`) and **SHA-256 verification** before launching Android's package installer
+- **GitHub Releases modal** (button beside Software Update) with release notes, maintainer credit, and a QR code to open the release on your phone
+
+## [feral TV 0.3.5](notes/v0.3.5.md) (2026-11-25)
+
+Sideload build for Android TV (Android 7.0+), signed with the dev key, so it installs over earlier feral builds without losing profiles or progress.
+
+## [feral TV 0.3.0](notes/v0.3.0.md) (2026-11-25)
+
+Sideload build for Android TV (Android 7.0+), signed with the dev key, so it installs over earlier feral builds without losing profiles or progress.
+
+## [feral TV 0.2.0](notes/v0.2.0.md) (2026-11-25)
+
+Sideload build for Android TV (Android 7.0+), signed with the dev key, so it installs over earlier feral builds without losing profiles or progress.
