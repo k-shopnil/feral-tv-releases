@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.4](notes/v0.4.4.md)** — 2026-12-01 _(Latest)_
+- **[v0.4.7](notes/v0.4.7.md)** — 2026-12-03 _(Latest)_
+- **[v0.4.4](notes/v0.4.4.md)** — 2026-12-01
 - **[v0.4.3](notes/v0.4.3.md)** — 2026-12-01
 - **[v0.4.2](notes/v0.4.2.md)** — 2026-12-01
 - **[v0.4.1](notes/v0.4.1.md)** — 2026-11-30
@@ -22,6 +23,19 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.7](notes/v0.4.7.md) (2026-12-03)
+
+### What's changed
+- **4K starts in seconds:** 4K titles now start in about 5–7 s instead of over a minute, and no longer stop to buffer with minutes already downloaded. Smoother on low-memory TVs (0 dropped frames measured).
+- **Subtitles on Blu-ray 4K copies:** compressed Blu-ray subtitle tracks (Shang-Chi and others) now show. The film's own full English track is picked first, then On Demand, then forced.
+- **Attack on Titan:** Seasons 1–2 open the Japanese copy directly with English subtitles; no more "Switched to another copy" or out-of-sync audio.
+- **Continue Watching:** hold OK on a card → **Don't want to Continue Watching**. Titles 90 % watched leave the row (Details still resumes; the next episode shows as Up next).
+- **Episodes during playback:** Back from the episode list returns to the player where you were, without stacking pages.
+- **My List / Loved:** changes made from the options menu show up right away on My feral and Home.
+- **New badges:** **NEW SEASON** when a whole new season arrives (checked against its air date), **NEW EPISODES** for new episodes.
+- **Subtitles setting:** On / Off / Default (English) in Edit profile and Additional settings.
+- Rounded play/pause icons in the player; no IMAX label on the Doomsday hero.
 
 ## [v0.4.4](notes/v0.4.4.md) (2026-12-01)
 
