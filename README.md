@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.7](notes/v0.4.7.md)** — 2026-12-03 _(Latest)_
+- **[v0.4.8](notes/v0.4.8.md)** — 2026-12-04 _(Latest)_
+- **[v0.4.7](notes/v0.4.7.md)** — 2026-12-03
 - **[v0.4.4](notes/v0.4.4.md)** — 2026-12-01
 - **[v0.4.3](notes/v0.4.3.md)** — 2026-12-01
 - **[v0.4.2](notes/v0.4.2.md)** — 2026-12-01
@@ -23,6 +24,18 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.8](notes/v0.4.8.md) (2026-12-04)
+
+### Feral Fan
+- **Actor pages:** open any featured actor from a title's Top Cast & crew (ringed portraits) or from Search. Bio, facts, upcoming film and every title of theirs in the library, sorted Fan's order / Newest / Oldest.
+- **Follow:** follow actors from their page; they appear under **My feral → Following**, with **Discover More** to find more.
+- **Search, rebuilt:** forgives typos ("strnger thigns", "tom cruse", "oppenhimer"), finds names typed without spaces ("lalaland"), and shows the best match on top: a title (with Resume when you've started it) or the actor. Says **Finding…** while it looks, never "nothing found" too early. Type from a phone or hardware keyboard too.
+- **Better "More like this":** picks by series, writers, directors and themes (Project Hail Mary → The Martian).
+- **My feral:** section icons for My List, Loved ones and Following.
+- **Logos:** dark lettering on title logos (Modern Family, New Girl) now shows on dark backgrounds.
+
+The first launch after updating re-reads the catalog once in the background (a few minutes on slower TVs). Everything stays usable meanwhile.
 
 ## [v0.4.7](notes/v0.4.7.md) (2026-12-03)
 
