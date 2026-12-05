@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.8](notes/v0.4.8.md)** — 2026-12-04 _(Latest)_
+- **[v0.4.9](notes/v0.4.9.md)** — 2026-12-05 _(Latest)_
+- **[v0.4.8](notes/v0.4.8.md)** — 2026-12-04
 - **[v0.4.7](notes/v0.4.7.md)** — 2026-12-03
 - **[v0.4.4](notes/v0.4.4.md)** — 2026-12-01
 - **[v0.4.3](notes/v0.4.3.md)** — 2026-12-01
@@ -24,6 +25,15 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.9](notes/v0.4.9.md) (2026-12-05)
+
+### Fixes
+- **Next episode card:** after the next episode starts, the "Next episode" card now goes away. Before, it stayed on screen frozen at "1" and offered the episode after that one until you pressed Back.
+- **Continue Watching for shows:** a show now stays in Continue Watching until its last episode is watched. Before, if the next episode started and you left in its first minute, the whole show dropped off the row. You can still remove a show by hand.
+
+### Faster mornings (catalog side, no update needed)
+- TVs that were off overnight now catch up with small catalog updates in seconds, instead of re-reading the whole catalog for several minutes after turning on.
 
 ## [v0.4.8](notes/v0.4.8.md) (2026-12-04)
 
