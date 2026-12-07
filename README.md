@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.9](notes/v0.4.9.md)** — 2026-12-05 _(Latest)_
+- **[v0.4.10](notes/v0.4.10.md)** — 2026-12-07 _(Latest)_
+- **[v0.4.9](notes/v0.4.9.md)** — 2026-12-05
 - **[v0.4.8](notes/v0.4.8.md)** — 2026-12-04
 - **[v0.4.7](notes/v0.4.7.md)** — 2026-12-03
 - **[v0.4.4](notes/v0.4.4.md)** — 2026-12-01
@@ -25,6 +26,18 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.10](notes/v0.4.10.md) (2026-12-07)
+
+### Player
+- **Quick buttons beside Play:** the ±10 s buttons are gone (Left/Right on the remote still skip). Left of Play is **Start Over**. Right of Play is **Next Episode** for shows (or the next item on the Marvel tab), and a **CC** subtitles on/off button for movies and last episodes. The buttons show their name when you move onto them.
+- **Next episode card:** comes later, in the last minute or less instead of 90 seconds before the end, and counts down 10 seconds instead of 5. A new **Keep watching** button lets you stay for the credits (Back still works too).
+- **Pause screen:** after 10 seconds paused, a calm "You were watching" screen shows the title, episode and time left. Press any button to bring the controls back.
+- **Slow to load?** If a normal (non-4K) copy keeps stopping to load, a small hint suggests picking another copy. 4K playback is unchanged.
+
+### Fixes
+- **New Girl logo:** no longer looks cut into black and white blocks.
+- **Continue Watching:** the card hint now says it resumes playback.
 
 ## [v0.4.9](notes/v0.4.9.md) (2026-12-05)
 
