@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.10](notes/v0.4.10.md)** — 2026-12-07 _(Latest)_
+- **[v0.4.10.1](notes/v0.4.10.1.md)** — 2026-12-07 _(Latest)_
+- **[v0.4.10](notes/v0.4.10.md)** — 2026-12-07
 - **[v0.4.9](notes/v0.4.9.md)** — 2026-12-05
 - **[v0.4.8](notes/v0.4.8.md)** — 2026-12-04
 - **[v0.4.7](notes/v0.4.7.md)** — 2026-12-03
@@ -26,6 +27,13 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.10.1](notes/v0.4.10.1.md) (2026-12-07)
+
+### Player touch-ups
+- **Pause screen:** for shows, the line under the episode name is now that episode's own story, not the show's slogan (which was the same on every episode).
+- **Pause screen:** the time left ("19 min left") now lines up with the text above it.
+- **CC button:** when subtitles are on, the button shows a small green tick instead of turning white, so it no longer looks selected.
 
 ## [v0.4.10](notes/v0.4.10.md) (2026-12-07)
 
