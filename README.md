@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.10.1](notes/v0.4.10.1.md)** — 2026-12-07 _(Latest)_
+- **[v0.4.10.2](notes/v0.4.10.2.md)** — 2026-12-08 _(Latest)_
+- **[v0.4.10.1](notes/v0.4.10.1.md)** — 2026-12-07
 - **[v0.4.10](notes/v0.4.10.md)** — 2026-12-07
 - **[v0.4.9](notes/v0.4.9.md)** — 2026-12-05
 - **[v0.4.8](notes/v0.4.8.md)** — 2026-12-04
@@ -27,6 +28,16 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.10.2](notes/v0.4.10.2.md) (2026-12-08)
+
+### Fresh look
+- **New logo:** the glass feral logo in the header; it animates while the catalog updates.
+- **Featured titles:** new arrivals lead, plus trending and great older titles.
+- **New pill:** featured titles show "New", "New Season" or "New Episodes".
+- **New font:** the whole app now uses SF Pro.
+- **Startup:** the setup screen shows the animated logo; the launch splash uses the glass wolf.
+- **Settings:** the version number is big again, and What's New lines up with the rest of the page.
 
 ## [v0.4.10.1](notes/v0.4.10.1.md) (2026-12-07)
 
