@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.10.2](notes/v0.4.10.2.md)** — 2026-12-08 _(Latest)_
+- **[v0.4.11](notes/v0.4.11.md)** — 2026-12-12 _(Latest)_
+- **[v0.4.10.2](notes/v0.4.10.2.md)** — 2026-12-08
 - **[v0.4.10.1](notes/v0.4.10.1.md)** — 2026-12-07
 - **[v0.4.10](notes/v0.4.10.md)** — 2026-12-07
 - **[v0.4.9](notes/v0.4.9.md)** — 2026-12-05
@@ -28,6 +29,17 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.11](notes/v0.4.11.md) (2026-12-12)
+
+### What's new
+- **Featured franchises:** 55 hand-picked series and universes (Harry Potter, Star Wars, MCU, DC, James Bond…) get their own row on Home, a top spot in Search and their own page.
+- **One DC:** every DC Comics film and show in one franchise, The Batman included.
+- **Franchise page:** official series artwork and logo, colours taken from the artwork (Marvel stays red, DC stays blue), sort by release, story order, fan favourites or newest, and Save to My feral.
+- **Collections:** make your own playlists in My feral (+ New), pin them to Home; hold ＋ on a title to save it to a collection.
+- **Pause screen:** the whole title always fits, with a softer glow and darker dim.
+- **Search:** results show right away, even while the app is updating its catalog.
+- **Marvel tab:** becomes "Sports · Coming Soon" after the Marvel fest ends (18 December).
 
 ## [v0.4.10.2](notes/v0.4.10.2.md) (2026-12-08)
 
