@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.11](notes/v0.4.11.md)** — 2026-12-12 _(Latest)_
+- **[v0.4.11.1](notes/v0.4.11.1.md)** — 2026-12-13 _(Latest)_
+- **[v0.4.11](notes/v0.4.11.md)** — 2026-12-12
 - **[v0.4.10.2](notes/v0.4.10.2.md)** — 2026-12-08
 - **[v0.4.10.1](notes/v0.4.10.1.md)** — 2026-12-07
 - **[v0.4.10](notes/v0.4.10.md)** — 2026-12-07
@@ -29,6 +30,12 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.11.1](notes/v0.4.11.1.md) (2026-12-13)
+
+### What's new
+- **Smoother series playback:** episodes in MKV files (Hannibal and many other shows) no longer stutter every few seconds on Xiaomi TVs. The app now tells the TV the real frame rate (23.976), so the TV stops dropping a frame every few seconds.
+- **Title menu:** hold OK on a Continue Watching title and the whole menu fits on screen again, down to Not Interested.
 
 ## [v0.4.11](notes/v0.4.11.md) (2026-12-12)
 
