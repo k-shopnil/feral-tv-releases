@@ -34,7 +34,7 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 ## [v0.4.11.1](notes/v0.4.11.1.md) (2026-12-13)
 
 ### What's new
-- **Smoother playback:** some shows no longer stutter every few seconds on certain TVs. The app now tells the TV the video's exact frame rate.
+- **Vsync major hotfix:** video on some content no longer stutters or skips frames on certain TVs. The app now tells the TV each video's exact frame rate, so every frame lines up with the screen's refresh.
 - **Title menu:** the hold-OK menu fits on screen again when it has every option.
 
 ## [v0.4.11](notes/v0.4.11.md) (2026-12-12)
