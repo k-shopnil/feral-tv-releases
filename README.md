@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.11.1](notes/v0.4.11.1.md)** — 2026-12-13 _(Latest)_
+- **[v0.4.11.2](notes/v0.4.11.2.md)** — 2026-12-14 _(Latest)_
+- **[v0.4.11.1](notes/v0.4.11.1.md)** — 2026-12-13
 - **[v0.4.11](notes/v0.4.11.md)** — 2026-12-12
 - **[v0.4.10.2](notes/v0.4.10.2.md)** — 2026-12-08
 - **[v0.4.10.1](notes/v0.4.10.1.md)** — 2026-12-07
@@ -30,6 +31,13 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.11.2](notes/v0.4.11.2.md) (2026-12-14)
+
+### What's new
+- **Vsync major hotfix** (from 0.4.11.1): video on some content no longer stutters or skips frames on certain TVs. The app now tells the TV each video's exact frame rate, so every frame lines up with the screen's refresh.
+- **Cinema camera copies:** titles only available as a camera recording from a cinema are no longer recommended anywhere. Search still finds them, and their page now says so, with a note to check back later for a better copy.
+- **Title menu** (from 0.4.11.1): the hold-OK menu fits on screen again when it has every option.
 
 ## [v0.4.11.1](notes/v0.4.11.1.md) (2026-12-13)
 
