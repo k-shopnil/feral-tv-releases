@@ -34,8 +34,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 ## [v0.4.11.1](notes/v0.4.11.1.md) (2026-12-13)
 
 ### What's new
-- **Smoother series playback:** episodes in MKV files (Hannibal and many other shows) no longer stutter every few seconds on Xiaomi TVs. The app now tells the TV the real frame rate (23.976), so the TV stops dropping a frame every few seconds.
-- **Title menu:** hold OK on a Continue Watching title and the whole menu fits on screen again, down to Not Interested.
+- **Smoother playback:** some shows no longer stutter every few seconds on certain TVs. The app now tells the TV the video's exact frame rate.
+- **Title menu:** the hold-OK menu fits on screen again when it has every option.
 
 ## [v0.4.11](notes/v0.4.11.md) (2026-12-12)
 
