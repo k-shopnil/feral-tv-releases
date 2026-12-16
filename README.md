@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.11.2](notes/v0.4.11.2.md)** — 2026-12-14 _(Latest)_
+- **[v0.4.12](notes/v0.4.12.md)** — 2026-12-16 _(Latest)_
+- **[v0.4.11.2](notes/v0.4.11.2.md)** — 2026-12-14
 - **[v0.4.11.1](notes/v0.4.11.1.md)** — 2026-12-13
 - **[v0.4.11](notes/v0.4.11.md)** — 2026-12-12
 - **[v0.4.10.2](notes/v0.4.10.2.md)** — 2026-12-08
@@ -31,6 +32,19 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.12](notes/v0.4.12.md) (2026-12-16)
+
+### What's new
+- Details: **Top Cast** and **More like this** now share one toggle under the title info; More like this opens a grid of similar titles. The page fades softly at the top and bottom while scrolling.
+- Home: **hold left** on the remote to open a Genres list (12 genres), each with its own page of popular titles. The hint under the cards tells you how.
+- Home banner: a new "New" label for fresh titles, seasons and episodes.
+- Episodes: the left column now shows the full description; the episode list fades at its edges and runtimes have more room.
+- Back buttons are now a simple chevron.
+- Cinema camera copies: the quality notice moved to a card at the top right, so rows below stay on screen.
+- Franchise rows snap back to their start when you return to the first title.
+- Diagnostics: feral sends a small report once a month (device, speed, errors, profile names, never what you search or watch), so playback problems can be fixed. Turn it off in **Settings → Additional settings**; send one now from **Settings → About**.
+- Settings → About shows whether your device plays 4K, and **Exit feral** now sits in the Settings menu.
 
 ## [v0.4.11.2](notes/v0.4.11.2.md) (2026-12-14)
 
