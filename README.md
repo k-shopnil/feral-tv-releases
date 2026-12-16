@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.12](notes/v0.4.12.md)** — 2026-12-16 _(Latest)_
+- **[v0.4.12.1](notes/v0.4.12.1.md)** — 2026-12-16 _(Latest)_
+- **[v0.4.12](notes/v0.4.12.md)** — 2026-12-16
 - **[v0.4.11.2](notes/v0.4.11.2.md)** — 2026-12-14
 - **[v0.4.11.1](notes/v0.4.11.1.md)** — 2026-12-13
 - **[v0.4.11](notes/v0.4.11.md)** — 2026-12-12
@@ -32,6 +33,14 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.12.1](notes/v0.4.12.1.md) (2026-12-16)
+
+### What's new
+- **Touch screens:** feral now works by touch on touch TVs and monitors, tablets, and handheld PCs that run Android apps. The remote works exactly as before; the touch extras only appear after you touch the screen and step aside on the next remote press.
+- Player: tap to show or hide the controls, double-tap the left or right side to jump 10 s, double-tap the middle to pause, drag the progress bar to seek, and tap **← Home** to leave.
+- Home: swiping the rows gives them more room, and a **Genres** entry appears in the top bar while you use touch.
+- Menus, drawers and pickers close when you tap outside them; **Back** labels go back when tapped; tap the cast avatars to open the cast row, then a person to open their page.
 
 ## [v0.4.12](notes/v0.4.12.md) (2026-12-16)
 
