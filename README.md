@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.12.1](notes/v0.4.12.1.md)** — 2026-12-16 _(Latest)_
+- **[v0.4.12.2](notes/v0.4.12.2.md)** — 2026-12-16 _(Latest)_
+- **[v0.4.12.1](notes/v0.4.12.1.md)** — 2026-12-16
 - **[v0.4.12](notes/v0.4.12.md)** — 2026-12-16
 - **[v0.4.11.2](notes/v0.4.11.2.md)** — 2026-12-14
 - **[v0.4.11.1](notes/v0.4.11.1.md)** — 2026-12-13
@@ -33,6 +34,13 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.12.2](notes/v0.4.12.2.md) (2026-12-16)
+
+### What's new
+- **Network check:** at launch feral quietly checks that your internet connection can reach our servers. If it can't, you'll see a clear message instead of titles that won't play, with **Try again**.
+- **Clearer playback messages:** if your TV can't play a video, feral now says so in plain words: it's a limit of the TV, not a problem with feral. Server and connection problems get their own simple messages.
+- Anything truly unexpected now says it's on us and asks you to send a report from **Settings → About → Send diagnostics** so we can fix it.
 
 ## [v0.4.12.1](notes/v0.4.12.1.md) (2026-12-16)
 
