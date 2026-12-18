@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.12.2](notes/v0.4.12.2.md)** — 2026-12-16 _(Latest)_
+- **[v0.4.12.3](notes/v0.4.12.3.md)** — 2026-12-18 _(Latest)_
+- **[v0.4.12.2](notes/v0.4.12.2.md)** — 2026-12-16
 - **[v0.4.12.1](notes/v0.4.12.1.md)** — 2026-12-16
 - **[v0.4.12](notes/v0.4.12.md)** — 2026-12-16
 - **[v0.4.11.2](notes/v0.4.11.2.md)** — 2026-12-14
@@ -34,6 +35,16 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.12.3](notes/v0.4.12.3.md) (2026-12-18)
+
+### What's new
+- **Accessibility settings:** a new page for subtitles. Change Show, Size, text colour, background and edge, and see each change in a live preview. New: black text on a white background. Your choices apply everywhere subtitles can be styled.
+- **Your TV at a glance:** Settings → About shows what your TV's own hardware can play: 4K, HEVC, 10-bit, HDR10 and Dolby Digital 5.1.
+- **feral's software decoders (Experimental):** in Settings → Additional settings, off by default. If your TV can't play a sound format (Dolby Digital, Dolby Digital Plus, DTS, TrueHD) or HEVC video up to 1080p, feral can decode it itself. Your TV's own hardware is always tried first. 4K and HDR stay with your TV's hardware.
+- **Choose a version** now keeps your pick whenever your TV can play it.
+- **Touch screens:** drag from the left edge on Home to open Genres. Holding left for Genres can be switched off.
+- The app is a little bigger (about 13 MB) because it now carries the software decoders.
 
 ## [v0.4.12.2](notes/v0.4.12.2.md) (2026-12-16)
 
