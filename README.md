@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.12.3](notes/v0.4.12.3.md)** — 2026-12-18 _(Latest)_
+- **[v0.4.12.4](notes/v0.4.12.4.md)** — 2026-12-19 _(Latest)_
+- **[v0.4.12.3](notes/v0.4.12.3.md)** — 2026-12-18
 - **[v0.4.12.2](notes/v0.4.12.2.md)** — 2026-12-16
 - **[v0.4.12.1](notes/v0.4.12.1.md)** — 2026-12-16
 - **[v0.4.12](notes/v0.4.12.md)** — 2026-12-16
@@ -35,6 +36,11 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.12.4](notes/v0.4.12.4.md) (2026-12-19)
+
+### What's new
+- Bug fixes and stability improvements.
 
 ## [v0.4.12.3](notes/v0.4.12.3.md) (2026-12-18)
 
