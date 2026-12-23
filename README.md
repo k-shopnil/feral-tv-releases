@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.12.4](notes/v0.4.12.4.md)** — 2026-12-19 _(Latest)_
+- **[v0.4.13](notes/v0.4.13.md)** — 2026-12-23 _(Latest)_
+- **[v0.4.12.4](notes/v0.4.12.4.md)** — 2026-12-19
 - **[v0.4.12.3](notes/v0.4.12.3.md)** — 2026-12-18
 - **[v0.4.12.2](notes/v0.4.12.2.md)** — 2026-12-16
 - **[v0.4.12.1](notes/v0.4.12.1.md)** — 2026-12-16
@@ -36,6 +37,18 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.13](notes/v0.4.13.md) (2026-12-23)
+
+### What's new
+- **New top bar:** tabs sit together in one group, the open tab glows, and the highlight slides smoothly as you move. The previous tab no longer stays lit for a moment.
+- **Relaxed card view:** fewer, larger cards with more space. Turn it on in Settings → Accessibility → Card view. Each profile keeps its own choice.
+- **Softer edges:** cards fade out at the sides of the screen as you scroll.
+- **Player:** clearer subtitles button, loading spinner and skip indicators that stay readable on bright and dark scenes.
+- **Hold OK menu:** a cleaner design, with room for every option.
+- **Details:** the title's name now shows next to the back arrow.
+- **Seasonal snow:** a light snowfall on the main tabs until January 7. Turn it off in Settings → Additional settings.
+- **Settings:** release notes no longer overlap the QR code, and "Hold left on Home to open Genres" moved to Additional settings.
 
 ## [v0.4.12.4](notes/v0.4.12.4.md) (2026-12-19)
 
