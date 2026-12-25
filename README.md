@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.13.2](notes/v0.4.13.2.md)** — 2026-12-25 _(Latest)_
+- **[v0.4.13.3](notes/v0.4.13.3.md)** — 2026-12-25 _(Latest)_
+- **[v0.4.13.2](notes/v0.4.13.2.md)** — 2026-12-25
 - **[v0.4.13.1](notes/v0.4.13.1.md)** — 2026-12-24
 - **[v0.4.13](notes/v0.4.13.md)** — 2026-12-23
 - **[v0.4.12.4](notes/v0.4.12.4.md)** — 2026-12-19
@@ -39,6 +40,17 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.13.3](notes/v0.4.13.3.md) (2026-12-25)
+
+### What's new
+- Hold the right arrow on Home for six seconds to jump straight to Settings.
+- Holding left on Home still opens Genres; one switch in Settings → Additional settings now covers both, and the on-screen hints tell you about each.
+- Thicker, clearer progress bar on Continue Watching cards.
+- New look for the closed-captions button while captions are on.
+- The pause screen waits a little longer, and its glow is replaced by a soft light across the bottom edge.
+- Fresh colours for the header logo, its loading animation and the start-up wolf.
+- Behind the scenes: the app's keys are no longer readable inside the APK, logs are stripped from release builds, and anything carrying a key now refuses an unencrypted connection.
 
 ## [v0.4.13.2](notes/v0.4.13.2.md) (2026-12-25)
 
