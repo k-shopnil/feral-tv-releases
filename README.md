@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.13.1](notes/v0.4.13.1.md)** — 2026-12-24 _(Latest)_
+- **[v0.4.13.2](notes/v0.4.13.2.md)** — 2026-12-25 _(Latest)_
+- **[v0.4.13.1](notes/v0.4.13.1.md)** — 2026-12-24
 - **[v0.4.13](notes/v0.4.13.md)** — 2026-12-23
 - **[v0.4.12.4](notes/v0.4.12.4.md)** — 2026-12-19
 - **[v0.4.12.3](notes/v0.4.12.3.md)** — 2026-12-18
@@ -38,6 +39,16 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.4.13.2](notes/v0.4.13.2.md) (2026-12-25)
+
+### What's new
+- Search always finds a title when you type its exact name, even a very common word.
+- Search understands words like "series" or "movies" at the end.
+- New look for the Top 10 numbers.
+- Long season names now fit properly in the season selector.
+- Selected new series get an evening spot on Home when a new episode arrives.
+- Small touch-ups to the top bar.
 
 ## [v0.4.13.1](notes/v0.4.13.1.md) (2026-12-24)
 
