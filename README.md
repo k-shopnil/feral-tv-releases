@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.5.0.1](notes/v0.5.0.1.md)** — 2026-12-28 _(Latest)_
+- **[v0.5.0.2](notes/v0.5.0.2.md)** — 2026-12-28 _(Latest)_
+- **[v0.5.0.1](notes/v0.5.0.1.md)** — 2026-12-28
 - **[v0.5.0](notes/v0.5.0.md)** — 2026-12-28
 - **[v0.4.13.3](notes/v0.4.13.3.md)** — 2026-12-25
 - **[v0.4.13.2](notes/v0.4.13.2.md)** — 2026-12-25
@@ -42,6 +43,14 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.5.0.2](notes/v0.5.0.2.md) (2026-12-28)
+
+### What's new
+- Title pages: Top Cast takes only the space it needs, so the page no longer scrolls up too far.
+- Coming back from an episode returns you to that episode in the list.
+
+Everything from 0.5.0.1 is included.
 
 ## [v0.5.0.1](notes/v0.5.0.1.md) (2026-12-28)
 
