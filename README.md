@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.4.13.3](notes/v0.4.13.3.md)** — 2026-12-25 _(Latest)_
+- **[v0.5.0](notes/v0.5.0.md)** — 2026-12-28 _(Latest)_
+- **[v0.4.13.3](notes/v0.4.13.3.md)** — 2026-12-25
 - **[v0.4.13.2](notes/v0.4.13.2.md)** — 2026-12-25
 - **[v0.4.13.1](notes/v0.4.13.1.md)** — 2026-12-24
 - **[v0.4.13](notes/v0.4.13.md)** — 2026-12-23
@@ -40,6 +41,21 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.5.0](notes/v0.5.0.md) (2026-12-28)
+
+### What's new
+- Cards marked New Season or New Episodes now open straight on that season, with the first new episode selected. Back takes you to the title page.
+- The Episodes button on the big banner does the same when the show has new episodes.
+- Roomier episode lists: taller rows, bigger pictures, more space between title and description, and a clock icon next to the running time.
+- The profile picker has a thicker mint-to-white ring set apart from the picture, so it is easy to see who is selected.
+- Top Cast and More like this on title pages now scroll fully into view in one smooth movement, with no faded or cut-off rows.
+- The round buttons on title pages now show their name when selected, such as Add to My List or Start over.
+- Going back from the player returns you to the card you opened.
+- While browsing, title details sit closer to the row and grow when the menu is hidden, and rows no longer shift when you move sideways.
+- Holding left for Genres or right for Settings on Home now works after a short hold at the end of a row, instead of up to six seconds.
+- Movies now comes before Shows in the top menu.
+- Smoother light sweep and clearer icons in the hold-OK options menu.
 
 ## [v0.4.13.3](notes/v0.4.13.3.md) (2026-12-25)
 
