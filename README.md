@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.5.2](notes/v0.5.2.md)** — 2026-12-29 _(Latest)_
+- **[v0.5.3](notes/v0.5.3.md)** — 2026-12-29 _(Latest)_
+- **[v0.5.2](notes/v0.5.2.md)** — 2026-12-29
 - **[v0.5.1](notes/v0.5.1.md)** — 2026-12-29
 - **[v0.5.0.2](notes/v0.5.0.2.md)** — 2026-12-28
 - **[v0.5.0.1](notes/v0.5.0.1.md)** — 2026-12-28
@@ -45,6 +46,19 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.5.3](notes/v0.5.3.md) (2026-12-29)
+
+### What's new
+- Title pages show the whole description. Long ones scroll: go up to it, press OK to read, and BACK returns to the buttons.
+- Title pages open in place, including ones you're halfway through.
+- Caption settings inside the player: size, colour, background and edge, each with a live preview.
+- Settings → Accessibility is tidier, with its own Caption settings page and the trailer, motion and navigation options together.
+- "Don't want to Continue Watching" now also forgets the unfinished progress. Finished episodes stay marked as watched.
+- Toggles in Settings always show which option you're on.
+- Smaller touches in the player: a download icon and spinner for subtitles, no more subtitles on/off popup, and a softer pause screen bar.
+
+Everything from 0.5.2 is included.
 
 ## [v0.5.2](notes/v0.5.2.md) (2026-12-29)
 
