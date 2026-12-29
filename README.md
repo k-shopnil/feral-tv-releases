@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.5.3](notes/v0.5.3.md)** — 2026-12-29 _(Latest)_
+- **[v0.5.4](notes/v0.5.4.md)** — 2026-12-29 _(Latest)_
+- **[v0.5.3](notes/v0.5.3.md)** — 2026-12-29
 - **[v0.5.2](notes/v0.5.2.md)** — 2026-12-29
 - **[v0.5.1](notes/v0.5.1.md)** — 2026-12-29
 - **[v0.5.0.2](notes/v0.5.0.2.md)** — 2026-12-28
@@ -46,6 +47,16 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.5.4](notes/v0.5.4.md) (2026-12-29)
+
+### What's new
+- feral now fits any screen: TVs, projectors and handhelds that report an unusual size no longer get tiny or cut-off pages.
+- Wider screens show more cards per row, and taller ones show more rows.
+- People and collection pages and the pause screen stay lined up with the edges on every shape.
+- On a standard TV everything looks the same as before.
+
+Everything from 0.5.3 is included.
 
 ## [v0.5.3](notes/v0.5.3.md) (2026-12-29)
 
