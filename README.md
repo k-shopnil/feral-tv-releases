@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.5.1](notes/v0.5.1.md)** — 2026-12-29 _(Latest)_
+- **[v0.5.2](notes/v0.5.2.md)** — 2026-12-29 _(Latest)_
+- **[v0.5.1](notes/v0.5.1.md)** — 2026-12-29
 - **[v0.5.0.2](notes/v0.5.0.2.md)** — 2026-12-28
 - **[v0.5.0.1](notes/v0.5.0.1.md)** — 2026-12-28
 - **[v0.5.0](notes/v0.5.0.md)** — 2026-12-28
@@ -44,6 +45,15 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.5.2](notes/v0.5.2.md) (2026-12-29)
+
+### What's new
+- Home opens much faster after a fresh launch: about 5 seconds instead of 10 on our test TV.
+- Movies, Shows and Anime are prepared in the background, so they open with less waiting.
+- Title pages: Top Cast is clear and fully visible when the page opens, and the page sits a little higher.
+
+Everything from 0.5.1 is included.
 
 ## [v0.5.1](notes/v0.5.1.md) (2026-12-29)
 
