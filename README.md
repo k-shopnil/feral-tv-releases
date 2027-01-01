@@ -4,7 +4,8 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 
 ## Releases
 
-- **[v0.5.4](notes/v0.5.4.md)** — 2026-12-29 _(Latest)_
+- **[v0.5.6](notes/v0.5.6.md)** — 2027-01-01 _(Latest)_
+- **[v0.5.4](notes/v0.5.4.md)** — 2026-12-29
 - **[v0.5.3](notes/v0.5.3.md)** — 2026-12-29
 - **[v0.5.2](notes/v0.5.2.md)** — 2026-12-29
 - **[v0.5.1](notes/v0.5.1.md)** — 2026-12-29
@@ -47,6 +48,16 @@ Release notes for **Feral TV**. Update in-app via **Settings → App updates**.
 - **[feral TV 0.2.0](notes/v0.2.0.md)** — 2026-11-25
 
 ---
+
+## [v0.5.6](notes/v0.5.6.md) (2027-01-01)
+
+### What's new
+- Videos on a server with an expired security certificate play again.
+- New Enforce Secure Mode switch in Settings → Additional settings, off by default.
+- Turn it on to play only from servers that pass a security check. Safer, but some videos may not play.
+- A clear message when Secure Mode blocks a video, and how to allow it.
+
+Everything from 0.5.4 is included.
 
 ## [v0.5.4](notes/v0.5.4.md) (2026-12-29)
 
